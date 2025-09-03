@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://basic-todo-app-f2w5.onrender.com/api/:path*"
+    }
+  ]
+}
